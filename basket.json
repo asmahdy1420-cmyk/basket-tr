@@ -1,0 +1,7 @@
+[
+  {"name": "Whole milk", "query": "süt 1 l", "unit": "l", "qty": 6, "include": ["süt"], "exclude": ["çikolata", "muz", "çilek", "kakao", "badem", "yulaf", "bebek", "laktozsuz", "yağsız", "yarım", "light"]},
+  {"name": "Eggs", "query": "yumurta 30'lu", "unit": "pc", "qty": 30, "include": ["yumurta"], "exclude": ["çikolata", "sürpriz", "bıldırcın"]},
+  {"name": "Rice", "query": "baldo pirinç", "unit": "kg", "qty": 2, "include": ["baldo", "pirinç"]},
+  {"name": "Sunflower oil", "query": "ayçiçek yağı", "unit": "l", "qty": 5, "include": ["ayçiçek", "yağ"]},
+  {"name": "Red lentils", "query": "kırmızı mercimek", "unit": "kg", "qty": 1, "include": ["kırmızı", "mercimek"], "exclude": ["çorba"]}
+]
